@@ -1,0 +1,21 @@
+protein_id,gene_symbol,antibody_name,protein_type,phosphorylation_site,protein_accession,assay,cohort,mapping_source,mapping_status,annotation_status
+SYNGENE001|SYNGENE001,SYNGENE001,SYNGENE001,Putative total protein,,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE002|SYNGENE002,SYNGENE002,SYNGENE002,Putative total protein,,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE003|SYNGENE003,SYNGENE003,SYNGENE003,Putative total protein,,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE004|SYNGENE004,SYNGENE004,SYNGENE004,Putative total protein,,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE005|SYNGENE005,SYNGENE005,SYNGENE005,Putative total protein,,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE006|SYNGENE006,SYNGENE006,SYNGENE006,Putative total protein,,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE007|SYNGENE007,SYNGENE007,SYNGENE007,Putative total protein,,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE008|SYNGENE008,SYNGENE008,SYNGENE008,Putative total protein,,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE009|SYNGENE009,SYNGENE009,SYNGENE009,Putative total protein,,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE010|SYNGENE010,SYNGENE010,SYNGENE010,Putative total protein,,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE011|SYNGENE011,SYNGENE011,SYNGENE011,Putative total protein,,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE012|SYNGENE012,SYNGENE012,SYNGENE012,Putative total protein,,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE013|SYNGENE013,SYNGENE013,SYNGENE013,Putative total protein,,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE014|SYNGENE014,SYNGENE014,SYNGENE014,Putative total protein,,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE015|SYNGENE015,SYNGENE015,SYNGENE015,Putative total protein,,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE016|SYNGENE016_pS100,SYNGENE016,SYNGENE016_pS100,Phosphoprotein,S100,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE017|SYNGENE017_pS100,SYNGENE017,SYNGENE017_pS100,Phosphoprotein,S100,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE018|SYNGENE018_pS100,SYNGENE018,SYNGENE018_pS100,Phosphoprotein,S100,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE019|SYNGENE019_pS100,SYNGENE019,SYNGENE019_pS100,Phosphoprotein,S100,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic
+SYNGENE020|SYNGENE020_pS100,SYNGENE020,SYNGENE020_pS100,Phosphoprotein,S100,,Synthetic RPPA,SYNTHETIC,Synthetic generator,Synthetic,Synthetic

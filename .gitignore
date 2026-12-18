@@ -141,3 +141,13 @@ desktop.ini
 /month3_transcriptomics/single_cell/outputs/tables/leiden_marker_genes.csv
 /month3_transcriptomics/single_cell/outputs/tables/celltype_composition_per_sample.csv
 /month3_transcriptomics/single_cell/reports/qc_summary_before_filtering.csv
+
+# ==========================================
+# Month 4 - Proteomics data protection
+# ==========================================
+
+/04_proteomics/data/raw/
+/04_proteomics/data/processed/
+/04_proteomics/outputs/
+/04_proteomics/data/tmp/
+/04_proteomics/data/cache/
