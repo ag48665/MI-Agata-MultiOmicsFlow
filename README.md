@@ -1,3 +1,112 @@
+<!-- PROJECT_PORTFOLIO_V1 -->
+
+# MI-Agata-MultiOmicsFlow
+
+## Multi-Omics Bioinformatics and Survival Machine Learning
+
+A six-module bioinformatics portfolio investigating
+breast cancer using TCGA-BRCA molecular and clinical data.
+
+The project covers data preparation, quality control,
+molecular interpretation, cross-omics integration,
+survival modeling and computational reproducibility.
+
+## Project Modules
+
+| Module | Research Focus | Documentation |
+|---|---|---|
+| 01 - Genomics | Clinical and mutation feature engineering | [Scripts](scripts/) |
+| 02 - Epigenomics | DNA methylation analysis | [Report](month2_epigenomics/reports/month2_final_report.md) |
+| 03 - Transcriptomics | RNA expression and differential analysis | [Report](month3_transcriptomics/reports/tcga_brca_final_summary.md) |
+| 04 - Proteomics | RPPA processing and biological interpretation | [Report](04_proteomics/docs/month4_proteomics_final_report.md) |
+| 05 - Multi-Omics | Patient alignment and exploratory integration | [Report](05_multiomics/docs/month5_final_integration_report.md) |
+| 06 - Machine Learning | Overall survival risk modeling | [Report](06_machine_learning/docs/month6_final_machine_learning_report.md) |
+
+## Research Workflow
+
+```mermaid
+flowchart TD
+    A[TCGA-BRCA] --> B[Genomics]
+    A --> C[Epigenomics]
+    A --> D[Transcriptomics]
+    A --> E[Proteomics]
+    B --> F[Quality Control]
+    C --> F
+    D --> F
+    E --> F
+    F --> G[73 Matched Patients]
+    G --> H[Exploratory Integration]
+    G --> I[Survival Modeling]
+    I --> J[Fixed Validation Splits]
+    J --> K[Training-only Preprocessing]
+    K --> L[Ridge Cox and Held-out Evaluation]
+    H --> M[Research Reports]
+    L --> M
+    L --> N[Reproducibility Audit]
+    N --> M
+```
+
+## Key Results
+
+| Metric | Result |
+|---|---:|
+| Matched multi-omics patients | 73 |
+| Molecular modalities | 4 |
+| Month 6 candidate molecular features | 67,458 |
+| Observed survival events | 25 |
+| Model specifications | 7 |
+| Validation folds | 15 |
+| Model fits in the comparison | 105 |
+| Reproduced Month 6 files | 16/16 |
+
+## Survival Modeling Results
+
+| Model | Mean C-index |
+|---|---:|
+| Clinical baseline | 0.5977 |
+| Transcriptomics | 0.5719 |
+| Clinical + integrated multi-omics | 0.5714 |
+| Proteomics | 0.5488 |
+| Integrated multi-omics | 0.5211 |
+| Epigenomics | 0.4567 |
+| Genomics | 0.4480 |
+
+The prespecified integrated molecular score did not
+improve mean discrimination over the clinical baseline.
+
+This is an exploratory result from a small selected
+retrospective cohort, not evidence that molecular data
+lack prognostic value.
+
+## Technical Skills
+
+- Python, NumPy, Pandas and SciPy
+- Molecular data preprocessing and quality control
+- Differential expression analysis
+- Multi-omics patient harmonization
+- Principal component analysis
+- Scikit-learn and scikit-survival
+- Regularized Cox survival regression
+- Repeated cross-validation
+- Git and GitHub
+- Computational reproducibility and data integrity
+
+## Reproducibility and Data Governance
+
+Month 6 model evaluation was computationally replayed
+from prepared input matrices, with 16 identical files.
+
+The portfolio presents aggregate research findings.
+Private recovery datasets and patient-level modeling
+inputs are managed separately from portfolio documents.
+
+Independent external validation has not been performed.
+This research is not intended for clinical deployment.
+
+---
+
+## Previously Established Project Documentation
+
 # Month 3 — Transcriptomics Analysis | TCGA-BRCA
 
 **MI-Agata-MultiOmicsFlow — Transcriptomics Module**
