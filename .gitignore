@@ -151,3 +151,9 @@ desktop.ini
 /04_proteomics/outputs/
 /04_proteomics/data/tmp/
 /04_proteomics/data/cache/
+
+# Month 5 - Data protection
+/data/raw/
+/data/processed/
+/month2_epigenomics/data/raw/
+/month2_epigenomics/data/processed/
