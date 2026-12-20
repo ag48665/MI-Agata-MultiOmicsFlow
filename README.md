@@ -78,6 +78,31 @@ This is an exploratory result from a small selected
 retrospective cohort, not evidence that molecular data
 lack prognostic value.
 
+## Scientific Visualizations
+
+### Overall Survival Model Comparison
+
+![Model comparison](portfolio/figures/01_survival_model_comparison.png)
+
+Lines show fold ranges, not confidence intervals.
+The dashed line marks the 0.5 reference.
+
+### Molecular Variance Retained by PC1
+
+![PCA variance](portfolio/figures/02_molecular_pca_variance.png)
+
+Explained variance is not prognostic importance.
+
+### Paired Model Stability
+
+![Model stability](portfolio/figures/03_paired_model_stability.png)
+
+Adding multi-omics improved 7 of 15 folds and worsened 8.
+Repeated folds are dependent; results are descriptive.
+
+[Aggregate results](portfolio/aggregate_results.json) |
+[Figure generation script](portfolio/scripts/01_generate_figures.py)
+
 ## Technical Skills
 
 - Python, NumPy, Pandas and SciPy
