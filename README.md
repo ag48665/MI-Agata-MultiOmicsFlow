@@ -11,6 +11,10 @@ The project covers data preparation, quality control,
 molecular interpretation, cross-omics integration,
 survival modeling and computational reproducibility.
 
+## Final Scientific Research Report
+
+[Read the complete research report](portfolio/final_scientific_research_report.md)
+
 ## Project Modules
 
 | Module | Research Focus | Documentation |
